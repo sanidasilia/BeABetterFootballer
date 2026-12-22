@@ -1,0 +1,28 @@
+.wellness-page { display: grid; gap: 14px; }
+.wellness-page .page-title { display: flex; align-items: center; gap: 10px; margin: 0; }
+.wellness-page .page-title svg { color: var(--primary); }
+.wellness-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 12px; }
+.wellness-page label { display: grid; gap: 7px; color: var(--muted); font-size: 12px; }
+.wellness-page input, .wellness-page select, .wellness-page textarea {
+  width: 100%; min-width: 0; padding: 11px; border: 1px solid var(--border);
+  border-radius: 8px; background: var(--background); color: var(--text);
+  font-size: 16px;
+}
+.wellness-notes { margin-top: 14px; }
+.wellness-summary { display: grid; gap: 8px; }
+.wellness-summary strong { font-size: 36px; color: var(--primary); }
+.wellness-summary small { font-size: 14px; }
+.wellness-chart { display: flex; gap: 10px; height: 190px; overflow-x: auto; padding-top: 15px; }
+.wellness-bar-item { flex: 1; min-width: 35px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.wellness-bar-item strong { font-size: 12px; }
+.wellness-bar-track { flex: 1; width: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.wellness-bar { width: 70%; max-width: 40px; background: var(--primary); border-radius: 5px 5px 0 0; }
+.wellness-bar-item small { color: var(--muted); font-size: 10px; }
+.wellness-entry { display: flex; justify-content: space-between; gap: 12px; padding: 13px 0; border-top: 1px solid var(--border); }
+.wellness-entry .tags { margin-top: 8px; }
+.wellness-actions { display: flex; align-items: flex-start; gap: 6px; }
+@media(max-width: 480px) {
+  .wellness-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .wellness-entry { flex-direction: column; }
+  .wellness-actions { justify-content: flex-end; }
+}

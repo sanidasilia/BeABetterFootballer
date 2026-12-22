@@ -1,0 +1,70 @@
+.workouts-page{display:grid;gap:18px}
+.wb-eyebrow{font-size:10px;font-weight:800;letter-spacing:1.6px;color:var(--primary)}
+.workouts-page .page-title{margin:5px 0}
+.wb-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.wb-stat{display:grid;gap:7px}
+.wb-stat svg,.wb-stat strong{color:var(--primary)}
+.wb-stat strong{font-size:27px}
+.wb-stat span{font-size:12px;color:var(--muted)}
+.wb-toolbar{display:flex;gap:10px}
+.wb-search{display:flex;align-items:center;gap:10px;flex:1;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 12px;color:var(--muted);min-width:0}
+.wb-search input{border:0;background:transparent;color:var(--text);outline:none;width:100%;min-width:0}
+.wb-categories{display:flex;gap:7px;overflow-x:auto;padding-bottom:5px}
+.wb-categories button{white-space:nowrap;padding:8px 13px;border:1px solid var(--border);border-radius:20px;background:var(--surface);color:var(--muted);font-size:12px}
+.wb-categories button.active{background:var(--primary);color:var(--primary-text,var(--background));border-color:var(--primary);font-weight:700}
+.wb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.wb-card{display:flex;flex-direction:column;gap:12px;transition:border-color .2s}
+.wb-card:hover{border-color:var(--primary)}
+.wb-card-top{display:flex;align-items:center;gap:9px}
+.wb-card-top .tag{margin-left:auto}
+.wb-card-icon{width:44px;height:44px;border-radius:12px;background:var(--surface-hover);color:var(--primary);display:grid;place-items:center}
+.wb-card h3{margin:2px 0 0;font-size:17px}
+.wb-card p{font-size:13px;color:var(--muted);margin:0;min-height:32px}
+.wb-details{display:flex;flex-wrap:wrap;gap:10px;color:var(--muted);font-size:11px}
+.wb-details span{display:flex;align-items:center;gap:4px}
+.wb-status{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:11px}
+.wb-dot{width:7px;height:7px;border-radius:50%;background:var(--warning)}
+.wb-dot.ready{background:var(--primary)}
+.wb-actions{display:flex;gap:7px;border-top:1px solid var(--border);padding-top:12px;margin-top:auto}
+.wb-actions .btn{flex:1}
+.wb-icon{display:grid;place-items:center;background:transparent;border:0;color:var(--muted);border-radius:8px;padding:7px;flex-shrink:0}
+.wb-icon:hover,.wb-icon.selected{color:var(--primary);background:var(--surface-hover)}
+.wb-icon.danger:hover{color:var(--danger)}
+.wb-icon:disabled{opacity:.3;cursor:default}
+.wb-backdrop{position:fixed;inset:0;background:#0009;z-index:300;display:grid;place-items:center;padding:16px}
+.wb-editor{width:min(820px,100%);max-height:92dvh;background:var(--surface);border:1px solid var(--border);border-radius:18px;display:flex;flex-direction:column;overflow:hidden}
+.wb-editor-header,.wb-editor-footer{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.wb-editor-header{border-bottom:1px solid var(--border)}
+.wb-editor-header h2{margin:5px 0;font-size:20px}
+.wb-editor-footer{border-top:1px solid var(--border);justify-content:flex-end}
+.wb-editor-body{padding:20px;overflow-y:auto;display:grid;gap:16px;min-height:0}
+.wb-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.wb-form label{display:grid;gap:6px;font-size:12px;color:var(--muted);min-width:0}
+.wb-form input,.wb-form select,.wb-form textarea{width:100%;min-width:0;padding:10px;border:1px solid var(--border);border-radius:8px;background:var(--background);color:var(--text)}
+.wb-form input:focus,.wb-form select:focus,.wb-form textarea:focus{outline:1px solid var(--primary)}
+.wb-wide{grid-column:1/-1}
+.wb-exercise{padding:13px;background:var(--background);border:1px solid var(--border);border-radius:12px}
+.wb-exercise-header{display:flex;align-items:center;gap:7px;margin-bottom:12px}
+.wb-exercise-header>div{flex:1;min-width:0}
+.wb-exercise-header strong,.wb-exercise-header small{display:block;overflow-wrap:anywhere}
+.wb-exercise-header small{color:var(--muted);font-size:11px;margin-top:3px}
+.wb-number{color:var(--primary);font-weight:700}
+.wb-exercise-form{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.wb-picker{border:1px solid var(--border);border-radius:12px;padding:10px;display:grid;gap:8px}
+.wb-picker-list{max-height:240px;overflow-y:auto}
+.wb-picker-list button{display:flex;align-items:center;justify-content:space-between;text-align:left;width:100%;color:var(--text);border:0;border-bottom:1px solid var(--border);background:transparent;padding:10px;gap:8px}
+.wb-picker-list button:hover{background:var(--surface-hover)}
+.wb-picker-list small{display:block;color:var(--muted);margin-top:4px}
+.wb-empty{padding:28px;text-align:center;border:1px dashed var(--border);border-radius:10px;color:var(--muted);font-size:13px}
+.wb-error{padding:10px;border:1px solid var(--danger);border-radius:8px;color:var(--danger);font-size:13px}
+
+@media(max-width:600px){
+  .wb-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .wb-stat strong{font-size:23px}
+  .wb-exercise-form{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wb-backdrop{padding:0}
+  .wb-editor{height:100dvh;max-height:100dvh;border-radius:0}
+  .wb-editor-body,.wb-editor-header,.wb-editor-footer{padding:14px}
+  .wb-editor-footer{padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+  .wb-form input,.wb-form select,.wb-form textarea,.wb-search input{font-size:16px}
+}

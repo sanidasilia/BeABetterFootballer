@@ -1,0 +1,20 @@
+.tm-page{display:grid;gap:14px;max-width:650px;margin:auto}
+.tm-tabs{display:flex;gap:7px;overflow-x:auto;padding-bottom:5px}
+.tm-tabs button{white-space:nowrap;padding:9px 14px;border:1px solid var(--border);border-radius:20px;background:var(--surface);color:var(--muted);font-size:12px}
+.tm-tabs button.active{background:var(--primary);color:var(--primary-text,var(--background));border-color:var(--primary);font-weight:700}
+.tm-display,.tm-settings{display:grid;gap:18px}
+.tm-clock{width:min(270px,75vw);aspect-ratio:1;border-radius:50%;padding:8px;margin:12px auto;display:grid;place-items:center}
+.tm-clock-inner{width:100%;height:100%;border-radius:50%;background:var(--surface);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px}
+.tm-clock-inner strong{font-size:clamp(35px,10vw,56px);font-variant-numeric:tabular-nums}
+.tm-clock-inner small{color:var(--primary);font-weight:700;letter-spacing:2px}
+.tm-clock-inner span{font-size:13px;color:var(--muted)}
+.tm-controls{display:flex;justify-content:center;gap:10px}
+.tm-controls .btn{min-height:50px}
+.tm-controls .btn-primary{min-width:145px;font-size:16px}
+.tm-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tm-fields label{display:grid;gap:7px;font-size:12px;color:var(--muted)}
+.tm-fields input{width:100%;min-width:0;background:var(--background);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:12px;font-size:18px}
+.tm-success{text-align:center;color:var(--primary)}
+@media(max-width:500px){
+  .tm-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

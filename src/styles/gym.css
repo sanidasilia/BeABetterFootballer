@@ -1,0 +1,62 @@
+.gym-page{display:grid;gap:15px}
+.gym-selector{display:flex;align-items:center;gap:10px}
+.gym-selector>svg{color:var(--primary);flex-shrink:0}
+.gym-selector select{min-width:0;padding:11px;background:var(--background);color:var(--text);border:1px solid var(--border);border-radius:8px}
+.gym-selector select:first-of-type{flex:1}
+.gym-exercise{display:grid;gap:8px}
+.gym-exercise h2{margin:0;font-size:21px}
+.gym-exercise .tag{justify-self:start}
+.gym-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.gym-stat{display:grid;gap:9px}
+.gym-stat svg,.gym-stat strong{color:var(--primary)}
+.gym-stat strong{font-size:25px;font-weight:750}
+.gym-stat small{color:var(--muted);font-size:11px}
+.gym-chart{display:grid;gap:15px;min-width:0}
+.gym-chart-area{min-width:0;width:100%}
+.gym-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.gym-tabs button{white-space:nowrap;border:1px solid var(--border);background:var(--background);color:var(--muted);padding:8px 12px;border-radius:20px;font-size:12px}
+.gym-tabs button.active{background:var(--primary);color:var(--primary-text,var(--background));border-color:var(--primary);font-weight:600}
+.gym-empty{min-height:110px;display:grid;place-items:center;text-align:center;padding:18px;color:var(--muted);font-size:13px;border:1px dashed var(--border);border-radius:10px}
+.gym-history{display:grid;gap:12px;min-width:0}
+.gym-history h3{margin:0}
+.gym-table-wrap{overflow-x:auto}
+.gym-table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
+.gym-table th,.gym-table td{text-align:left;padding:12px 9px;border-bottom:1px solid var(--border)}
+.gym-table th{color:var(--muted);font-size:11px}
+.gym-table td svg{margin-left:5px;vertical-align:middle}
+.gym-pr{color:var(--primary);font-weight:700}
+.gym-record{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.gym-record>svg{color:var(--primary)}
+.gym-record>div{flex:1;min-width:0}
+.gym-record strong,.gym-record small{display:block}
+.gym-record small{color:var(--muted);font-size:11px;margin-top:5px}
+.gym-error{padding:10px;border:1px solid var(--danger);color:var(--danger);border-radius:8px}
+
+@media(max-width:600px){
+  .gym-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gym-stat strong{font-size:23px}
+  .gym-selector{flex-wrap:wrap}
+  .gym-selector select:first-of-type{width:calc(100% - 35px)}
+  .gym-selector select:last-of-type{width:100%}
+  .gym-selector select{font-size:16px}
+}
+
+.sp-panel{display:grid;gap:14px}
+.sp-panel h3{margin:0}
+.sp-status{display:flex;align-items:center;gap:10px;padding:13px;border-radius:10px;background:var(--surface-hover);color:var(--muted)}
+.sp-status.increase{color:var(--primary);border:1px solid var(--primary)}
+.sp-status.maintain,.sp-status.review{color:var(--warning)}
+.sp-weights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sp-weights>div{display:grid;gap:8px;padding:14px;background:var(--background);border:1px solid var(--border);border-radius:10px}
+.sp-weights small{font-size:11px;color:var(--muted)}
+.sp-weights strong{font-size:27px;color:var(--primary)}
+.sp-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sp-fields label{display:grid;gap:6px;color:var(--muted);font-size:12px}
+.sp-fields select,.sp-fields input{width:100%;min-width:0;padding:10px;background:var(--background);color:var(--text);border:1px solid var(--border);border-radius:8px}
+.sp-reasons{display:grid;gap:8px;font-size:13px;color:var(--muted)}
+.sp-panel>.tag{justify-self:start}
+
+@media(max-width:600px){
+  .sp-fields{grid-template-columns:1fr}
+  .sp-fields input,.sp-fields select{font-size:16px}
+}

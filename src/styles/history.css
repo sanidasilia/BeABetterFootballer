@@ -1,0 +1,31 @@
+.wh-page,.wh-chart,.wh-session-body,.wh-exercise{display:grid;gap:14px;min-width:0}
+.wh-toolbar,.wh-search,.wh-session summary,.wh-session-info{display:flex;align-items:center;gap:10px}
+.wh-search{flex:1;min-width:0;background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:10px;color:var(--muted)}
+.wh-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:var(--text)}
+.wh-toolbar select{padding:10px;border:1px solid var(--border);border-radius:9px;background:var(--surface);color:var(--text)}
+.wh-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.wh-stat{display:grid;gap:8px}
+.wh-stat strong,.wh-load{font-size:27px;color:var(--primary)}
+.wh-stat svg,.wh-done{color:var(--primary)}
+.wh-stat small,.wh-session-info small{color:var(--muted);font-size:11px}
+.wh-session summary{cursor:pointer;list-style:none}
+.wh-session summary::-webkit-details-marker{display:none}
+.wh-session-icon{display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;border-radius:10px;background:var(--surface-hover);color:var(--primary)}
+.wh-session-info{flex:1;align-items:flex-start;flex-direction:column;gap:5px}
+.wh-session-body{margin-top:15px;padding-top:15px;border-top:1px solid var(--border)}
+.wh-progress{height:6px;border-radius:10px;background:var(--surface-hover);overflow:hidden}
+.wh-progress>div{height:100%;background:var(--primary)}
+.wh-exercise{padding:12px;background:var(--background);border:1px solid var(--border);border-radius:9px}
+.wh-table-wrap{overflow-x:auto}
+.wh-table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:12px}
+.wh-table th,.wh-table td{padding:10px 8px;text-align:left;border-bottom:1px solid var(--border)}
+.wh-table th{color:var(--muted)}
+.wh-empty{padding:24px;text-align:center;color:var(--muted)}
+.wh-notes{padding:10px;background:var(--surface-hover);border-radius:8px;font-size:13px}
+.wh-error{padding:10px;color:var(--danger);border:1px solid var(--danger);border-radius:8px}
+@media(max-width:600px){
+  .wh-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wh-toolbar{flex-wrap:wrap}
+  .wh-toolbar input,.wh-toolbar select{font-size:16px}
+  .wh-session-info strong{font-size:14px}
+}

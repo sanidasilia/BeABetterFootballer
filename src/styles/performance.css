@@ -1,0 +1,22 @@
+.pf-page,.pf-form{display:grid;gap:14px;min-width:0}
+.pf-form label{display:grid;gap:6px;color:var(--muted);font-size:12px}
+.pf-form input,.pf-form select,.pf-form textarea{width:100%;min-width:0;padding:11px;border:1px solid var(--border);border-radius:8px;background:var(--background);color:var(--text)}
+.pf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pf-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.pf-stat{display:grid;gap:8px}
+.pf-stat small{color:var(--muted);font-size:11px}
+.pf-stat strong{font-size:clamp(17px,3vw,26px);color:var(--primary);overflow-wrap:anywhere}
+.pf-record{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.pf-record div{display:grid;gap:5px;min-width:0}
+.pf-record small{color:var(--muted);font-size:11px}
+.pf-record>strong{color:var(--primary);white-space:nowrap}
+.pf-empty{padding:25px;text-align:center;color:var(--muted);font-size:13px}
+.pf-error{padding:10px;border:1px solid var(--danger);color:var(--danger);border-radius:8px}
+@media(max-width:600px){
+  .pf-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pf-form input,.pf-form select,.pf-form textarea{font-size:16px}
+}
+.pf-guide{padding:13px;border-left:3px solid var(--primary);background:var(--surface-hover);border-radius:8px;font-size:13px;line-height:1.6}
+.pf-guide strong{color:var(--primary)}
+.pf-confirm{display:flex!important;align-items:center;gap:10px}
+.pf-confirm input{width:auto;accent-color:var(--primary)}

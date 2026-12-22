@@ -1,0 +1,336 @@
+.live-page {
+  display: grid;
+  gap: 12px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.live-page h2,
+.live-page h3,
+.live-page p {
+  margin: 0;
+}
+
+.live-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.live-heading > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.live-overview,
+.live-exercise,
+.live-finish,
+.live-start {
+  display: grid;
+  gap: 10px;
+}
+
+.live-start {
+  padding: 24px;
+  text-align: center;
+}
+
+.live-start > svg {
+  margin: auto;
+  color: var(--primary);
+}
+
+/* Workout progress */
+
+.live-progress {
+  height: 6px;
+  background: var(--surface-hover);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.live-progress > div {
+  height: 100%;
+  background: var(--primary);
+  transition: width 0.3s;
+}
+
+.live-overview small {
+  color: var(--muted);
+}
+
+/* Rest timer */
+
+.live-rest {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+  border-color: var(--primary);
+  text-align: center;
+}
+
+.live-rest > svg {
+  color: var(--primary);
+}
+
+.live-rest > span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.live-rest strong {
+  font-size: 32px;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Current exercise layout */
+
+.live-training-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+}
+
+.live-media,
+.live-metrics {
+  display: grid;
+  min-width: 0;
+  gap: 10px;
+}
+
+.live-media .exercise-demo {
+  margin: 0 !important;
+}
+
+.live-image {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.live-exercise iframe,
+.live-exercise video {
+  display: block;
+  max-width: 100%;
+}
+
+/* Exercise timer */
+
+.live-set-timer {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.live-timer-value {
+  color: var(--primary);
+  font-size: 36px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.live-timer-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.live-timer-actions .btn {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Instructions */
+
+.live-instructions {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.live-instructions summary {
+  cursor: pointer;
+  color: var(--primary);
+}
+
+.live-instructions p {
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.live-note {
+  padding: 10px;
+  background: var(--surface-hover);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.live-previous {
+  display: grid;
+  gap: 4px;
+  padding: 9px;
+  border-left: 3px solid var(--primary);
+  background: var(--background);
+  border-radius: 8px;
+}
+
+.live-previous small {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.live-previous strong {
+  color: var(--primary);
+  font-size: 13px;
+}
+
+/* Performance inputs */
+
+.live-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.live-page label {
+  display: grid;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.live-page input,
+.live-page select,
+.live-page textarea {
+  width: 100%;
+  min-width: 0;
+  background: var(--background);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 10px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.live-page input:focus,
+.live-page select:focus,
+.live-page textarea:focus {
+  border-color: var(--primary);
+}
+
+.live-inputs input {
+  font-size: 23px;
+  text-align: center;
+  font-weight: 600;
+  min-height: 48px;
+}
+
+/* Actions */
+
+.live-main-btn {
+  min-height: 46px;
+  width: 100%;
+  font-size: 15px;
+}
+
+.live-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.live-actions .btn {
+  flex: 1;
+}
+
+.live-success {
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 22px;
+}
+
+.live-success svg {
+  color: var(--primary);
+}
+
+.live-error {
+  color: var(--danger);
+  padding: 10px;
+  border: 1px solid var(--danger);
+  border-radius: 8px;
+}
+
+.live-exercise a {
+  text-decoration: none;
+}
+
+/* Mobile / iPhone */
+
+@media (max-width: 700px) {
+  .live-training-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .live-page {
+    gap: 8px;
+  }
+
+  .live-heading h2 {
+    font-size: 18px;
+  }
+
+  .live-exercise h2 {
+    font-size: 19px;
+  }
+
+  .live-page input,
+  .live-page select,
+  .live-page textarea {
+    font-size: 16px;
+  }
+
+  .live-inputs input {
+    font-size: 23px;
+    min-height: 48px;
+  }
+
+  .live-rest strong {
+    font-size: 28px;
+  }
+
+  .live-timer-value {
+    font-size: 32px;
+  }
+
+  .live-page .btn {
+    min-height: 44px;
+  }
+
+  .live-overview,
+  .live-exercise,
+  .live-finish {
+    gap: 10px;
+  }
+
+  .live-media .exercise-demo {
+    gap: 6px !important;
+  }
+}
